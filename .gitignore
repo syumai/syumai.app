@@ -1,0 +1,16 @@
+# Dependencies and build output
+/node_modules/
+/dist/
+/coverage/
+*.tsbuildinfo
+
+# Cloudflare and local credentials
+/.cloudflare/
+/.wrangler/
+.dev.vars*
+.env*
+*.pem
+
+# Local files
+.DS_Store
+npm-debug.log*

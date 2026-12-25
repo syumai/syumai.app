@@ -1,0 +1,21 @@
+{
+  "name": "syumai.app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "deploy:check": "npm run typecheck && npm run build && cf deploy dist --dry-run",
+    "deploy": "npm run build && cf deploy dist",
+    "typecheck": "tsc",
+    "build": "rm -rf dist && npm run generate",
+    "generate": "hono ssg --no-bindings -o dist && test -s dist/index.html && cp -R public/. dist/"
+  },
+  "devDependencies": {
+    "@hono/cli": "1.0.0-rc.9",
+    "cf": "1.4.0",
+    "hono": "5.0.5",
+    "typescript": "7.1.2",
+    "wrangler": "4.177.0"
+  },
+  "license": "MIT"
+}
