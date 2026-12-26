@@ -8,6 +8,12 @@ export type App = {
 
 export const apps: App[] = [
   {
+    name: "Runison",
+    url: "https://runison.syumai.app/",
+    thumbnail: "/runison.png",
+    description: "みんなでコードを書いて実行できる",
+  },
+  {
     name: "wakuwaku",
     url: "https://wakuwaku.syumai.app/",
     thumbnail: "/wakuwaku.svg",

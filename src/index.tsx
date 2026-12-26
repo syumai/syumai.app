@@ -24,8 +24,9 @@ const site = new Hono();
 const title = "syumai Apps";
 const siteUrl = "https://syumai.app/";
 const imageUrl = new URL("og.png", siteUrl).href;
-const imageAlt = "syumai Apps — wakuwaku、Flappy syumai、Flappy syumai 3D";
-const description = `syumai が作ったアプリとゲームの一覧。${apps.map(app => app.name).join("、")}。`;
+const appNames = apps.map(app => app.name).join("、");
+const imageAlt = `${title} — ${appNames}`;
+const description = `syumai が作ったアプリとゲームの一覧。${appNames}。`;
 
 site.use(jsxRenderer(({ children }) => (
   <html lang="ja">
